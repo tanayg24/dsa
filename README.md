@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/tanayg24/dsa/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 | [2050-parallel-courses-iii](https://github.com/tanayg24/dsa/tree/master/2050-parallel-courses-iii) |
 | [2071-maximum-number-of-tasks-you-can-assign](https://github.com/tanayg24/dsa/tree/master/2071-maximum-number-of-tasks-you-can-assign) |
+| [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/tanayg24/dsa/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/tanayg24/dsa/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/tanayg24/dsa/tree/master/2407-longest-increasing-subsequence-ii) |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/tanayg24/dsa/tree/master/2444-count-subarrays-with-fixed-bounds) |
@@ -330,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/tanayg24/dsa/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/tanayg24/dsa/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2050-parallel-courses-iii](https://github.com/tanayg24/dsa/tree/master/2050-parallel-courses-iii) |
+| [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/tanayg24/dsa/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/tanayg24/dsa/tree/master/2407-longest-increasing-subsequence-ii) |
 ## Memoization
 |  |
@@ -595,6 +597,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/tanayg24/dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1462-course-schedule-iv](https://github.com/tanayg24/dsa/tree/master/1462-course-schedule-iv) |
 | [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/tanayg24/dsa/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
+| [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/tanayg24/dsa/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 ## Matrix
 |  |
 | ------- |
@@ -764,6 +767,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/tanayg24/dsa/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/tanayg24/dsa/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2050-parallel-courses-iii](https://github.com/tanayg24/dsa/tree/master/2050-parallel-courses-iii) |
+| [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/tanayg24/dsa/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 ## Geometry
 |  |
 | ------- |
@@ -887,6 +891,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/tanayg24/dsa/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/tanayg24/dsa/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2050-parallel-courses-iii](https://github.com/tanayg24/dsa/tree/master/2050-parallel-courses-iii) |
+| [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/tanayg24/dsa/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -1050,10 +1055,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/tanayg24/dsa/tree/master/0802-find-eventual-safe-states) |
+| [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/tanayg24/dsa/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 ## Tarjan's SCC Algorithm
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/tanayg24/dsa/tree/master/0802-find-eventual-safe-states) |
+| [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/tanayg24/dsa/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
