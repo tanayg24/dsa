@@ -598,6 +598,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1462-course-schedule-iv](https://github.com/tanayg24/dsa/tree/master/1462-course-schedule-iv) |
 | [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/tanayg24/dsa/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/tanayg24/dsa/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/tanayg24/dsa/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Matrix
 |  |
 | ------- |
@@ -688,6 +689,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0802-find-eventual-safe-states](https://github.com/tanayg24/dsa/tree/master/0802-find-eventual-safe-states) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/tanayg24/dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1462-course-schedule-iv](https://github.com/tanayg24/dsa/tree/master/1462-course-schedule-iv) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/tanayg24/dsa/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -768,6 +770,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/tanayg24/dsa/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2050-parallel-courses-iii](https://github.com/tanayg24/dsa/tree/master/2050-parallel-courses-iii) |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/tanayg24/dsa/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/tanayg24/dsa/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Geometry
 |  |
 | ------- |
@@ -892,6 +895,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/tanayg24/dsa/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2050-parallel-courses-iii](https://github.com/tanayg24/dsa/tree/master/2050-parallel-courses-iii) |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/tanayg24/dsa/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/tanayg24/dsa/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -901,6 +905,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1591-strange-printer-ii](https://github.com/tanayg24/dsa/tree/master/1591-strange-printer-ii) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/tanayg24/dsa/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [2050-parallel-courses-iii](https://github.com/tanayg24/dsa/tree/master/2050-parallel-courses-iii) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/tanayg24/dsa/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## String Matching
 |  |
 | ------- |
