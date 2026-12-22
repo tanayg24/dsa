@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/tanayg24/dsa/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [2762-continuous-subarrays](https://github.com/tanayg24/dsa/tree/master/2762-continuous-subarrays) |
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/tanayg24/dsa/tree/master/2944-minimum-number-of-coins-for-fruits) |
+| [2945-find-maximum-non-decreasing-array-length](https://github.com/tanayg24/dsa/tree/master/2945-find-maximum-non-decreasing-array-length) |
 ## Hash Table
 |  |
 | ------- |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/tanayg24/dsa/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [2071-maximum-number-of-tasks-you-can-assign](https://github.com/tanayg24/dsa/tree/master/2071-maximum-number-of-tasks-you-can-assign) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/tanayg24/dsa/tree/master/2398-maximum-number-of-robots-within-budget) |
+| [2945-find-maximum-non-decreasing-array-length](https://github.com/tanayg24/dsa/tree/master/2945-find-maximum-non-decreasing-array-length) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -339,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/tanayg24/dsa/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/tanayg24/dsa/tree/master/2407-longest-increasing-subsequence-ii) |
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/tanayg24/dsa/tree/master/2944-minimum-number-of-coins-for-fruits) |
+| [2945-find-maximum-non-decreasing-array-length](https://github.com/tanayg24/dsa/tree/master/2945-find-maximum-non-decreasing-array-length) |
 ## Memoization
 |  |
 | ------- |
@@ -482,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0901-online-stock-span](https://github.com/tanayg24/dsa/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/tanayg24/dsa/tree/master/0907-sum-of-subarray-minimums) |
 | [0936-stamping-the-sequence](https://github.com/tanayg24/dsa/tree/master/0936-stamping-the-sequence) |
+| [2945-find-maximum-non-decreasing-array-length](https://github.com/tanayg24/dsa/tree/master/2945-find-maximum-non-decreasing-array-length) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -549,6 +553,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0853-car-fleet](https://github.com/tanayg24/dsa/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/tanayg24/dsa/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/tanayg24/dsa/tree/master/0907-sum-of-subarray-minimums) |
+| [2945-find-maximum-non-decreasing-array-length](https://github.com/tanayg24/dsa/tree/master/2945-find-maximum-non-decreasing-array-length) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -954,6 +959,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/tanayg24/dsa/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [2762-continuous-subarrays](https://github.com/tanayg24/dsa/tree/master/2762-continuous-subarrays) |
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/tanayg24/dsa/tree/master/2944-minimum-number-of-coins-for-fruits) |
+| [2945-find-maximum-non-decreasing-array-length](https://github.com/tanayg24/dsa/tree/master/2945-find-maximum-non-decreasing-array-length) |
 ## Counting
 |  |
 | ------- |
@@ -1012,6 +1018,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/tanayg24/dsa/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [2762-continuous-subarrays](https://github.com/tanayg24/dsa/tree/master/2762-continuous-subarrays) |
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/tanayg24/dsa/tree/master/2944-minimum-number-of-coins-for-fruits) |
+| [2945-find-maximum-non-decreasing-array-length](https://github.com/tanayg24/dsa/tree/master/2945-find-maximum-non-decreasing-array-length) |
 ## Iterator
 |  |
 | ------- |
@@ -1027,6 +1034,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/tanayg24/dsa/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/tanayg24/dsa/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/tanayg24/dsa/tree/master/2398-maximum-number-of-robots-within-budget) |
+| [2945-find-maximum-non-decreasing-array-length](https://github.com/tanayg24/dsa/tree/master/2945-find-maximum-non-decreasing-array-length) |
 ## Newton's Method
 |  |
 | ------- |
