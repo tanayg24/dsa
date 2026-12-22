@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2762-continuous-subarrays](https://github.com/tanayg24/dsa/tree/master/2762-continuous-subarrays) |
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/tanayg24/dsa/tree/master/2944-minimum-number-of-coins-for-fruits) |
 | [2945-find-maximum-non-decreasing-array-length](https://github.com/tanayg24/dsa/tree/master/2945-find-maximum-non-decreasing-array-length) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/tanayg24/dsa/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Hash Table
 |  |
 | ------- |
@@ -486,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/tanayg24/dsa/tree/master/0907-sum-of-subarray-minimums) |
 | [0936-stamping-the-sequence](https://github.com/tanayg24/dsa/tree/master/0936-stamping-the-sequence) |
 | [2945-find-maximum-non-decreasing-array-length](https://github.com/tanayg24/dsa/tree/master/2945-find-maximum-non-decreasing-array-length) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/tanayg24/dsa/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -554,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0901-online-stock-span](https://github.com/tanayg24/dsa/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/tanayg24/dsa/tree/master/0907-sum-of-subarray-minimums) |
 | [2945-find-maximum-non-decreasing-array-length](https://github.com/tanayg24/dsa/tree/master/2945-find-maximum-non-decreasing-array-length) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/tanayg24/dsa/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -960,6 +963,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2762-continuous-subarrays](https://github.com/tanayg24/dsa/tree/master/2762-continuous-subarrays) |
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/tanayg24/dsa/tree/master/2944-minimum-number-of-coins-for-fruits) |
 | [2945-find-maximum-non-decreasing-array-length](https://github.com/tanayg24/dsa/tree/master/2945-find-maximum-non-decreasing-array-length) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/tanayg24/dsa/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Counting
 |  |
 | ------- |
@@ -985,6 +989,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2398-maximum-number-of-robots-within-budget](https://github.com/tanayg24/dsa/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/tanayg24/dsa/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [2762-continuous-subarrays](https://github.com/tanayg24/dsa/tree/master/2762-continuous-subarrays) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/tanayg24/dsa/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -1019,6 +1024,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2762-continuous-subarrays](https://github.com/tanayg24/dsa/tree/master/2762-continuous-subarrays) |
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/tanayg24/dsa/tree/master/2944-minimum-number-of-coins-for-fruits) |
 | [2945-find-maximum-non-decreasing-array-length](https://github.com/tanayg24/dsa/tree/master/2945-find-maximum-non-decreasing-array-length) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/tanayg24/dsa/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Iterator
 |  |
 | ------- |
@@ -1131,6 +1137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0218-the-skyline-problem](https://github.com/tanayg24/dsa/tree/master/0218-the-skyline-problem) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/tanayg24/dsa/tree/master/2407-longest-increasing-subsequence-ii) |
+| [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/tanayg24/dsa/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Merge Sort
 |  |
 | ------- |
