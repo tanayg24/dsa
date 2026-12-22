@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2407-longest-increasing-subsequence-ii](https://github.com/tanayg24/dsa/tree/master/2407-longest-increasing-subsequence-ii) |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/tanayg24/dsa/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [2762-continuous-subarrays](https://github.com/tanayg24/dsa/tree/master/2762-continuous-subarrays) |
+| [2944-minimum-number-of-coins-for-fruits](https://github.com/tanayg24/dsa/tree/master/2944-minimum-number-of-coins-for-fruits) |
 ## Hash Table
 |  |
 | ------- |
@@ -337,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2050-parallel-courses-iii](https://github.com/tanayg24/dsa/tree/master/2050-parallel-courses-iii) |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/tanayg24/dsa/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/tanayg24/dsa/tree/master/2407-longest-increasing-subsequence-ii) |
+| [2944-minimum-number-of-coins-for-fruits](https://github.com/tanayg24/dsa/tree/master/2944-minimum-number-of-coins-for-fruits) |
 ## Memoization
 |  |
 | ------- |
@@ -951,6 +953,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2407-longest-increasing-subsequence-ii](https://github.com/tanayg24/dsa/tree/master/2407-longest-increasing-subsequence-ii) |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/tanayg24/dsa/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [2762-continuous-subarrays](https://github.com/tanayg24/dsa/tree/master/2762-continuous-subarrays) |
+| [2944-minimum-number-of-coins-for-fruits](https://github.com/tanayg24/dsa/tree/master/2944-minimum-number-of-coins-for-fruits) |
 ## Counting
 |  |
 | ------- |
@@ -992,6 +995,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/tanayg24/dsa/tree/master/1786-number-of-restricted-paths-from-first-to-last-node) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/tanayg24/dsa/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2762-continuous-subarrays](https://github.com/tanayg24/dsa/tree/master/2762-continuous-subarrays) |
+| [2944-minimum-number-of-coins-for-fruits](https://github.com/tanayg24/dsa/tree/master/2944-minimum-number-of-coins-for-fruits) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -1007,6 +1011,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2407-longest-increasing-subsequence-ii](https://github.com/tanayg24/dsa/tree/master/2407-longest-increasing-subsequence-ii) |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/tanayg24/dsa/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [2762-continuous-subarrays](https://github.com/tanayg24/dsa/tree/master/2762-continuous-subarrays) |
+| [2944-minimum-number-of-coins-for-fruits](https://github.com/tanayg24/dsa/tree/master/2944-minimum-number-of-coins-for-fruits) |
 ## Iterator
 |  |
 | ------- |
