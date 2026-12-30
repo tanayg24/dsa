@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0720-longest-word-in-dictionary](https://github.com/tanayg24/dsa/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/tanayg24/dsa/tree/master/0721-accounts-merge) |
 | [0739-daily-temperatures](https://github.com/tanayg24/dsa/tree/master/0739-daily-temperatures) |
+| [0745-prefix-and-suffix-search](https://github.com/tanayg24/dsa/tree/master/0745-prefix-and-suffix-search) |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/tanayg24/dsa/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/tanayg24/dsa/tree/master/0769-max-chunks-to-make-sorted) |
 | [0778-swim-in-rising-water](https://github.com/tanayg24/dsa/tree/master/0778-swim-in-rising-water) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/tanayg24/dsa/tree/master/0692-top-k-frequent-words) |
 | [0720-longest-word-in-dictionary](https://github.com/tanayg24/dsa/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/tanayg24/dsa/tree/master/0721-accounts-merge) |
+| [0745-prefix-and-suffix-search](https://github.com/tanayg24/dsa/tree/master/0745-prefix-and-suffix-search) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/tanayg24/dsa/tree/master/1857-largest-color-value-in-a-directed-graph) |
 ## Math
 |  |
@@ -417,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/tanayg24/dsa/tree/master/0692-top-k-frequent-words) |
 | [0720-longest-word-in-dictionary](https://github.com/tanayg24/dsa/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/tanayg24/dsa/tree/master/0721-accounts-merge) |
+| [0745-prefix-and-suffix-search](https://github.com/tanayg24/dsa/tree/master/0745-prefix-and-suffix-search) |
 | [0936-stamping-the-sequence](https://github.com/tanayg24/dsa/tree/master/0936-stamping-the-sequence) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/tanayg24/dsa/tree/master/1857-largest-color-value-in-a-directed-graph) |
 ## Greedy
@@ -463,6 +466,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0677-map-sum-pairs](https://github.com/tanayg24/dsa/tree/master/0677-map-sum-pairs) |
 | [0692-top-k-frequent-words](https://github.com/tanayg24/dsa/tree/master/0692-top-k-frequent-words) |
 | [0720-longest-word-in-dictionary](https://github.com/tanayg24/dsa/tree/master/0720-longest-word-in-dictionary) |
+| [0745-prefix-and-suffix-search](https://github.com/tanayg24/dsa/tree/master/0745-prefix-and-suffix-search) |
 ## Stack
 |  |
 | ------- |
@@ -821,6 +825,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0641-design-circular-deque](https://github.com/tanayg24/dsa/tree/master/0641-design-circular-deque) |
 | [0676-implement-magic-dictionary](https://github.com/tanayg24/dsa/tree/master/0676-implement-magic-dictionary) |
 | [0677-map-sum-pairs](https://github.com/tanayg24/dsa/tree/master/0677-map-sum-pairs) |
+| [0745-prefix-and-suffix-search](https://github.com/tanayg24/dsa/tree/master/0745-prefix-and-suffix-search) |
 | [0901-online-stock-span](https://github.com/tanayg24/dsa/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/tanayg24/dsa/tree/master/0933-number-of-recent-calls) |
 ## Two Pointers
